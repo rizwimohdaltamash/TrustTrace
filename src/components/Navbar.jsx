@@ -12,7 +12,7 @@ const Navbar = () => {
                             <RiShieldStarFill className="w-6 h-6 text-slate-900" />
                         </div>
                         <div>
-                            <h1 className="text-xl font-bold tracking-tight">TrustTrace</h1>
+                            <h1 className="text-xl font-bold tracking-tight">Hedamo</h1>
                             <p className="text-xs text-slate-400">Product Disclosure Platform</p>
                         </div>
                     </div>
