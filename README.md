@@ -181,13 +181,9 @@ Primary color scheme is defined in `src/index.css` using CSS custom properties. 
 
 All UI components are in `src/components/ui/` and follow shadcn/ui patterns. They accept standard React props and can be customized via className.
 
-##  License
-
-This project is private and proprietary.
-
 ##  Author
 
-Developed for Hedamo institutional product disclosure requirements.
+Developed by Muhammad Altamash Rizwi.
 
-# TrustTrace
+
 
